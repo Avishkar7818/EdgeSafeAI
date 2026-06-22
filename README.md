@@ -13,25 +13,26 @@ To make the system capable of sending alerts instantly.
 
 Python 3.10
 JavaScript (ES6+)
-AI / ML Frameworks
+
+AI / ML Frameworks:
 YOLOv8 (Ultralytics)
 OpenCV 4.x
 TensorFlow Lite
 
 
-Backend & API
+Backend & API:
 Flask (REST API)
 Rate Limiting
 HTTPS / SSL
 
 
-Hardware & Tools
+Hardware & Tools:
 Raspberry Pi 4B
 Pi Camera Module 3
 Ngrok / LocalTunnel
 
 
-Frontend / App
+Frontend / App:
 React Native
 Firebase Push Notif.
 REST API Integration
